@@ -2,6 +2,15 @@
 
 **🚧 Work in progress**: more points will be added and the content will be cleaned up.
 
+Some engineers and tech companies now release a large number of pull requests, very quickly, and still keep the quality high. **How do they do it?**
+
+To find out, I have been following engineers who share how they work with AI agents, such as **Lauren Tan (poteto)**, **Boris Cherny**, and **Addy Osmani**. Anthropic has also explained how its Claude Code team works, in two useful articles:
+
+- [How the Claude Code team does code review](https://claude.dev/blog/solving-code-review-at-anthropic/) (October 2026)
+- [How the Claude Code team thinks about verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/) (November 2026)
+
+This article collects the lessons I learned from these articles, from YouTube videos, and from my own work with AI coding agents.
+
 ## 📌 AGENTS.md: Every Line Must Earn Its Place
 
 **AGENTS.md (or CLAUDE.md) is sent to the model with every prompt.** Each line uses context, even when the task has nothing to do with it.
